@@ -36,7 +36,7 @@
     "@biomejs/biome": "2.6.12",
     "@gameroman/config": "0.3.0",
     "@solidjs/web": "2.0.0-rc.20",
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.5.0",
     "@types/node": "26.6.12",
     "rolldown": "1.5.1",
     "solid-js": "2.0.0-rc.20",
